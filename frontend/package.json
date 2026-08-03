@@ -12,10 +12,15 @@
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
     "axios": "^1.19.0",
+    "chart.js": "^4.5.1",
+    "diff2html": "^3.4.56",
     "react": "^19.2.8",
+    "react-chartjs-2": "^5.3.1",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.18.2",
-    "socket.io-client": "^4.8.3"
+    "socket.io-client": "^4.8.3",
+    "y-websocket": "^3.0.0",
+    "yjs": "^13.6.31"
   },
   "devDependencies": {
     "@types/react": "^19.2.17",
