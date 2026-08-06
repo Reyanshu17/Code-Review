@@ -54,7 +54,8 @@ export default function SnippetEditor() {
   // ── Socket setup ───────────────────────────────────────────────────────────
   useEffect(() => {
     if (isNew) return;
-    const socket = io('http://localhost:5001');
+    const socketUrl = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5001';
+    const socket = io(socketUrl);
     socketRef.current = socket;
 
     socket.emit('join_snippet', { snippetId: id, username: user?.username });
